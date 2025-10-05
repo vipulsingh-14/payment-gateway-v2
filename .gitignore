@@ -74,3 +74,4 @@ docker-compose.override.yml
 .cache/
 temp/
 tmp/
+venv_py312/
